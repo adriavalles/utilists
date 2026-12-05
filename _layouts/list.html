@@ -18,12 +18,15 @@ is_list: true
         </div>
     </div>
 </div>
-<p class="description d-print-none">
+<p class="description checklist-description d-print-none">
     {{ page.description }}
 </p>
 
 <div class="checklist-toolbar d-flex flex-column flex-sm-row align-items-sm-center justify-content-sm-between gap-2 mb-3 d-print-none">
-    <p id="progress-count" class="small text-muted mb-0" aria-live="polite" aria-atomic="true">0 of 0 items checked</p>
+    <p id="progress-count" class="checklist-progress-count small text-muted mb-0 text-nowrap" role="status" aria-live="polite" aria-atomic="true">
+        <span aria-hidden="true">0/0</span>
+        <span class="visually-hidden">0 of 0 items checked</span>
+    </p>
     <div class="checklist-actions d-flex flex-wrap gap-1" role="group" aria-label="Checklist actions">
         <button type="button" class="btn btn-sm checklist-action" id="clear-checked-items"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Reset progress</button>
         <button type="button" class="btn btn-sm checklist-action" id="toggle-checked-items-visibility"><i class="bi bi-eye-slash" aria-hidden="true"></i> Hide checked</button>

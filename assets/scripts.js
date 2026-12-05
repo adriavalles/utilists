@@ -60,7 +60,8 @@ function updateProgress() {
     elements.progressBar.style.width = `${progress}%`;
     elements.progressElement.setAttribute('aria-valuenow', progress);
     if (elements.progressCount) {
-        elements.progressCount.textContent = `${doneItems} of ${totalItems} items checked`;
+        elements.progressCount.querySelector('[aria-hidden="true"]').textContent = `${doneItems}/${totalItems}`;
+        elements.progressCount.querySelector('.visually-hidden').textContent = `${doneItems} of ${totalItems} items checked`;
     }
 }
 

@@ -12,6 +12,24 @@
     background: var(--bs-body-bg);
 }
 
+.checklist-toolbar::after {
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    height: 12px;
+    background: linear-gradient(to bottom, var(--bs-body-bg), rgba(var(--bs-body-bg-rgb), 0));
+    content: "";
+    pointer-events: none;
+}
+
+p.description.checklist-description {
+    max-width: none;
+}
+
+.checklist-progress-count {
+    font-variant-numeric: tabular-nums;
+}
+
 .checklist-action {
     --bs-btn-color: var(--bs-secondary-color);
     --bs-btn-bg: transparent;
