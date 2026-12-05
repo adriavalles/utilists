@@ -21,6 +21,18 @@ is_list: true
 <p class="description checklist-description d-print-none">
     {{ page.description }}
 </p>
+{% if page.safety_guidance %}
+<aside class="alert alert-light border small py-2 mb-3" aria-labelledby="safety-guidance-heading">
+    <h2 class="h6 mb-1" id="safety-guidance-heading">Safety guidance</h2>
+    <p class="mb-1">{{ page.safety_guidance.note }}</p>
+    <p class="mb-0">Sources:
+        {% for source in page.safety_guidance.sources %}
+        {% unless forloop.first %} · {% endunless %}<a href="{{ source.url }}">{{ source.title }}</a>
+        {% endfor %}
+        · Reviewed {{ page.safety_guidance.reviewed | date: "%-d %B %Y" }}.
+    </p>
+</aside>
+{% endif %}
 
 <div class="checklist-toolbar d-flex flex-column flex-sm-row align-items-sm-center justify-content-sm-between gap-2 mb-3 d-print-none">
     <p id="progress-count" class="checklist-progress-count small text-muted mb-0 text-nowrap" role="status" aria-live="polite" aria-atomic="true">

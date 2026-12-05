@@ -8,6 +8,15 @@ emoji: "🧑‍🍼"
 subtitle: "Essential items for a stress-free flight with your baby."
 description: "Prepare for a baby’s flight with a checklist for travel documents, feeding supplies, baby care, clothing, comfort items, and carry-on gear for the journey. Organize what you need before departure and keep in-flight necessities easy to reach."
 seo_description_max_words: 24
+safety_guidance:
+  reviewed: 2026-12-05
+  note: >-
+    Air travel is safe for most children. Ask a healthcare professional before flying if your child has a chronic heart or lung condition or sickle cell disease. CDC and FAA guidance recommends securing children in an approved child restraint system; check that it is certified for aircraft and fits the seat.
+  sources:
+    - title: CDC Yellow Book - Infants and Children
+      url: https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html
+    - title: FAA - Child Restraint Systems
+      url: https://www.faa.gov/travelers/fly_children/about-child-restraint-systems
 items:
     - name: Essentials
       items:

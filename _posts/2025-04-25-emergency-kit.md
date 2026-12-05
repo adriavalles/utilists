@@ -8,6 +8,13 @@ emoji: "🚨"
 subtitle: "Essential items for emergency preparedness at home."
 description: "Prepare a home emergency kit with water, food, first aid, lighting, batteries, important documents, communication, and personal care supplies. Review the list for your household and check stored items regularly so essentials are ready when needed."
 seo_description_max_words: 19
+safety_guidance:
+  reviewed: 2026-12-05
+  note: >-
+    Ready.gov recommends keeping at least three days of non-perishable food and one gallon of water per person per day for at least three days. Adapt supplies for your household, including children, pets, medical needs, and local hazards.
+  sources:
+    - title: Ready.gov - Basic Emergency Supply Kit
+      url: https://www.ready.gov/sites/default/files/documents/files/checklist3.pdf
 
 items:
     - name: Essentials
