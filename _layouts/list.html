@@ -23,6 +23,11 @@ is_list: true
     {{ page.description }}
 </p>
 
+<div class="d-flex flex-column flex-sm-row gap-2 mb-3 d-print-none" role="group" aria-label="Checklist actions">
+    <button type="button" class="btn btn-outline-secondary btn-sm" id="clear-checked-items"><i class="bi bi-arrow-clockwise"></i> Reset list progress</button>
+    <button type="button" class="btn btn-outline-secondary btn-sm" id="toggle-checked-items-visibility"><i class="bi bi-eye-slash"></i> Hide checked items</button>
+</div>
+
 <div class="row">
 
     <div class="col-lg-8">
@@ -40,14 +45,6 @@ is_list: true
     </div>
 
     <div class="col-lg-4 d-print-none" id="sidebar">
-        <p class="text-center">
-        <div class="btn-group btn-group-sm w-100" role="group" aria-label="Action buttons">
-            <button type="button" class="btn btn-outline-secondary" id="clear-checked-items"><i class="bi bi-arrow-clockwise"></i> Reset list progress</button>
-            <button type="button" class="btn btn-outline-secondary" id="toggle-checked-items-visibility"><i class="bi bi-eye-slash"></i> Hide checked items</button>
-        </div>
-        </p>
-
-
         {% for category in page.categories %}
         {% if site.categories[category].size <= 1%} {% continue %} {% endif %} <h5>Other {{ category | downcase }}
             checklists</h5>
