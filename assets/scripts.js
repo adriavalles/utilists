@@ -90,6 +90,11 @@ function updateVisibleListEdges() {
     document.querySelectorAll('ul.utilist').forEach(list => {
         const items = Array.from(list.querySelectorAll(':scope > li'));
         const visibleItems = items.filter(item => item.style.display !== 'none');
+        const completionMessage = list.nextElementSibling;
+
+        if (completionMessage?.classList.contains('list-complete-message')) {
+            completionMessage.hidden = items.length === 0 || visibleItems.length > 0;
+        }
 
         items.forEach(item => {
             item.classList.toggle('visible-first', item === visibleItems[0]);
