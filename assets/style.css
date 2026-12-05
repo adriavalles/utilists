@@ -81,17 +81,7 @@ p.description.home-description {
 }
 
 .home-category-toggle {
-    color: var(--bs-secondary-color);
-    background: var(--bs-light);
-    border-color: transparent;
     white-space: nowrap;
-}
-
-.home-category-toggle:hover,
-.home-category-toggle:focus-visible {
-    color: var(--bs-emphasis-color);
-    background: var(--bs-secondary-bg);
-    border-color: transparent;
 }
 
 @media (max-width: 575.98px) {
