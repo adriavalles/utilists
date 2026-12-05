@@ -11,8 +11,10 @@ footer#page-footer {
 
 /* Typography and Text */
 p.description {
-    margin: 30px 0;
-    text-align: justify;
+    max-width: 68ch;
+    margin: 24px 0;
+    line-height: 1.65;
+    text-align: left;
 }
 
 p#contribute small {
