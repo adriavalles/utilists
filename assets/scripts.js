@@ -10,6 +10,42 @@ const elements = {
     listItems: document.querySelectorAll('ul.utilist li'),
     checkboxes: document.querySelectorAll('ul.utilist .form-check-input')
 };
+const homeFilters = {
+    search: document.getElementById('list-search'),
+    category: document.getElementById('category-filter'),
+    cards: document.querySelectorAll('[data-list-card]'),
+    count: document.getElementById('list-results-count'),
+    emptyState: document.getElementById('no-list-results')
+};
+
+// Home page search and category filters
+function filterChecklistCards() {
+    if (!homeFilters.search || !homeFilters.category) return;
+
+    const query = homeFilters.search.value.trim().toLocaleLowerCase();
+    const selectedCategory = homeFilters.category.value;
+    let visibleCount = 0;
+
+    homeFilters.cards.forEach(card => {
+        const searchableText = `${card.dataset.title} ${card.dataset.subtitle} ${card.dataset.categories}`.toLocaleLowerCase();
+        const categories = (card.dataset.categories || '').split('|');
+        const matchesQuery = searchableText.includes(query);
+        const matchesCategory = !selectedCategory || categories.includes(selectedCategory);
+        const shouldShow = matchesQuery && matchesCategory;
+
+        card.classList.toggle('d-none', !shouldShow);
+        if (shouldShow) visibleCount++;
+    });
+
+    homeFilters.count.textContent = `Showing ${visibleCount} of ${homeFilters.cards.length} checklists`;
+    homeFilters.emptyState.hidden = visibleCount > 0;
+}
+
+if (homeFilters.search && homeFilters.category) {
+    homeFilters.search.addEventListener('input', filterChecklistCards);
+    homeFilters.category.addEventListener('change', filterChecklistCards);
+    filterChecklistCards();
+}
 
 // Progress bar functions
 function updateProgress() {

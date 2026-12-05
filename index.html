@@ -21,9 +21,27 @@ layout: default
 
 <section aria-labelledby="lists-heading">
     <h3 id="lists-heading" class="visually-hidden">Available checklists</h3>
+    <div class="row g-2 mb-3" role="search" aria-label="Find checklists">
+        <div class="col-md-8">
+            <label for="list-search" class="form-label">Search checklists</label>
+            <input id="list-search" class="form-control" type="search" placeholder="Try “travel” or “baby”">
+        </div>
+        <div class="col-md-4">
+            <label for="category-filter" class="form-label">Category</label>
+            <select id="category-filter" class="form-select">
+                <option value="">All categories</option>
+                {% assign categories = site.categories | sort %}
+                {% for category in categories %}
+                <option value="{{ category[0] | downcase | escape }}">{{ category[0] | escape }}</option>
+                {% endfor %}
+            </select>
+        </div>
+    </div>
+    <p id="list-results-count" class="small text-muted mb-2" role="status" aria-live="polite"></p>
+    <p id="no-list-results" class="text-muted" hidden>No checklists match your search. Try another term or category.</p>
     <ul class="row" id="utilists-preview">
         {% assign posts = site.posts | sort: 'title' %} {% for post in posts %}
-        <li class="col-md-4 list-unstyled d-flex mb-5 position-relative">
+        <li class="col-md-4 list-unstyled d-flex mb-5 position-relative" data-list-card data-title="{{ post.title | escape }}" data-subtitle="{{ post.subtitle | escape }}" data-categories="{{ post.categories | join: '|' | downcase | escape }}">
             <span class="align-self-center ms-2 me-2 flex-shrink-0 emoji">{{ post.emoji }}</span>
             <div class="flex-grow-1 ms-3">
                 <h4 class="mt-0">
