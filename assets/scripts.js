@@ -19,7 +19,6 @@ const homeFilters = {
     categoryToggle: document.getElementById('category-filter-toggle'),
     categoryToggleLabel: document.getElementById('category-filter-toggle-label'),
     cards: document.querySelectorAll('[data-list-card]'),
-    count: document.getElementById('list-results-count'),
     emptyState: document.getElementById('no-list-results')
 };
 
@@ -42,7 +41,6 @@ function filterChecklistCards() {
         if (shouldShow) visibleCount++;
     });
 
-    homeFilters.count.textContent = `Showing ${visibleCount} of ${homeFilters.cards.length} checklists`;
     homeFilters.emptyState.hidden = visibleCount > 0;
 }
 

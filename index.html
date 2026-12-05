@@ -42,8 +42,7 @@ layout: default
             </select>
         </div>
     </div>
-    <p id="list-results-count" class="small text-muted mb-2" role="status" aria-live="polite"></p>
-    <p id="no-list-results" class="text-muted" hidden>No checklists match your search. Try another term or category.</p>
+    <p id="no-list-results" class="text-muted" role="status" aria-live="polite" hidden>No checklists match your search. Try another term or category.</p>
     <ul class="row g-3" id="utilists-preview">
         {% assign posts = site.posts | sort: 'title' %} {% for post in posts %}
         <li class="col-sm-6 col-lg-4 list-unstyled position-relative" data-list-card data-title="{{ post.title | escape }}" data-subtitle="{{ post.subtitle | escape }}" data-categories="{{ post.categories | join: '|' | downcase | escape }}">
