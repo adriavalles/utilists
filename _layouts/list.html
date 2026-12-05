@@ -27,6 +27,7 @@ is_list: true
     <button type="button" class="btn btn-outline-secondary btn-sm" id="clear-checked-items"><i class="bi bi-arrow-clockwise"></i> Reset list progress</button>
     <button type="button" class="btn btn-outline-secondary btn-sm" id="toggle-checked-items-visibility"><i class="bi bi-eye-slash"></i> Hide checked items</button>
 </div>
+<p id="progress-count" class="small text-muted mb-3" aria-live="polite" aria-atomic="true">0 of 0 items checked</p>
 
 <div class="row">
 
@@ -69,6 +70,6 @@ is_list: true
     </div>
 </div>
 
-<div class="progress fixed-top mx-0 px-0 rounded-0" role="progressbar" aria-label="Progress of done items" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
-    <div class="progress-bar bg-secondary" style="width: 100%"></div>
+<div class="progress fixed-top mx-0 px-0 rounded-0" role="progressbar" aria-label="Progress of done items" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar bg-secondary" style="width: 0%"></div>
 </div>

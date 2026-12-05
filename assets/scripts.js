@@ -8,7 +8,8 @@ const elements = {
     clearButton: document.getElementById('clear-checked-items'),
     toggleButton: document.getElementById('toggle-checked-items-visibility'),
     listItems: document.querySelectorAll('ul.utilist li'),
-    checkboxes: document.querySelectorAll('ul.utilist .form-check-input')
+    checkboxes: document.querySelectorAll('ul.utilist .form-check-input'),
+    progressCount: document.getElementById('progress-count')
 };
 const homeFilters = {
     search: document.getElementById('list-search'),
@@ -53,10 +54,13 @@ function updateProgress() {
 
     const totalItems = elements.listItems.length;
     const doneItems = document.querySelectorAll('ul.utilist li.done').length;
-    const progress = (doneItems / totalItems) * 100;
+    const progress = totalItems ? (doneItems / totalItems) * 100 : 0;
 
     elements.progressBar.style.width = `${progress}%`;
     elements.progressElement.setAttribute('aria-valuenow', progress);
+    if (elements.progressCount) {
+        elements.progressCount.textContent = `${doneItems} of ${totalItems} items checked`;
+    }
 }
 
 // Visibility functions
