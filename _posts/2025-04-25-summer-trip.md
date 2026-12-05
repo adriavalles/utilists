@@ -15,10 +15,7 @@ items:
         - 'Passport or ID'
         - 'Phone and charger'
         - 'Prescription medications'
-        - 'Sunscreen'
         - 'Travel insurance'
-        - 'Wallet with cash and cards'
-        - 'Water bottle'
     - name: Clothing
       items:
         - 'Belt'

@@ -11,14 +11,7 @@ description: "Comprehensive guide to flying with a baby: essential items checkli
 items:
     - name: Essentials
       items:
-        - 'Baby carrier or sling'
-        - 'Diapers and wipes'
-        - 'Feeding supplies'
-        - 'ID and travel documents'
-        - 'Medications'
         - 'Phone and charger'
-        - 'Snacks'
-        - 'Spare clothes'
     - name: Essential Documents
       items:
         - 'Boarding pass'
@@ -30,6 +23,7 @@ items:
       items:
         - 'Baby lotion'
         - 'Changing pad'
+        - 'Diapers and wipes'
         - 'Diaper cream'
         - 'Hand sanitizer'
         - 'Pacifiers (with clips)'
@@ -43,12 +37,14 @@ items:
         - 'Burp cloths'
         - 'Formula (if needed)'
         - 'Milk storage bags'
+        - 'Snacks'
         - 'Sippy cups'
         - 'Spoons'
     - name: Comfort & Entertainment
       items:
         - 'Baby blanket'
         - 'Books'
+        - 'Baby carrier or sling'
         - 'Comfort items (favorite toy)'
         - 'Headphones (baby-safe)'
         - 'Lightweight stroller'
@@ -60,6 +56,7 @@ items:
         - 'Baby thermometer'
         - 'Children pain reliever'
         - 'First aid kit'
+        - 'Medications'
         - 'Nasal aspirator'
         - 'Sunscreen'
     - name: Clothing & Accessories

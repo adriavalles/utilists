@@ -13,11 +13,7 @@ items:
       items:
         - 'Business cards'
         - 'Company credit card'
-        - 'Laptop and charger'
-        - 'Passport/ID'
         - 'Phone and charger'
-        - 'Professional attire'
-        - 'Travel documents'
         - 'Wallet'
     - name: Professional Attire
       items:
@@ -84,4 +80,4 @@ items:
         - 'Packing cubes'
         - 'Travel wallet'
         - 'Ziploc bags'
---- 
+---
