@@ -89,12 +89,24 @@ ul#utilists-preview {
 }
 
 ul#utilists-preview .emoji {
-    font-size: 2.8em;
+    font-size: 2.2em;
+    line-height: 1.15;
     transition: transform 0.3s ease;
 }
 
-ul#utilists-preview li:hover .emoji {
+ul#utilists-preview li:hover .emoji,
+ul#utilists-preview li:focus-within .emoji {
     transform: scale(1.2);
+}
+
+.checklist-card {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.checklist-card:hover,
+.checklist-card:focus-within {
+    border-color: #adb5bd;
+    box-shadow: var(--bs-box-shadow-sm);
 }
 
 #emoji-jumbo {

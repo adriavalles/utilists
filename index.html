@@ -39,16 +39,20 @@ layout: default
     </div>
     <p id="list-results-count" class="small text-muted mb-2" role="status" aria-live="polite"></p>
     <p id="no-list-results" class="text-muted" hidden>No checklists match your search. Try another term or category.</p>
-    <ul class="row" id="utilists-preview">
+    <ul class="row g-3" id="utilists-preview">
         {% assign posts = site.posts | sort: 'title' %} {% for post in posts %}
-        <li class="col-md-4 list-unstyled d-flex mb-5 position-relative" data-list-card data-title="{{ post.title | escape }}" data-subtitle="{{ post.subtitle | escape }}" data-categories="{{ post.categories | join: '|' | downcase | escape }}">
-            <span class="align-self-center ms-2 me-2 flex-shrink-0 emoji">{{ post.emoji }}</span>
-            <div class="flex-grow-1 ms-3">
-                <h4 class="mt-0">
-                    <a href="{{ post.permalink | relative_url }}" class="stretched-link link-dark link-opacity-50-hover link-offset-1 link-underline-opacity-25 link-underline-opacity-0-hover" title="{{ post.subtitle }}">{{ post.title }}</a>
-                </h4>
-                <p class="mb-0">{{ post.subtitle }}</p>
-            </div>
+        <li class="col-sm-6 col-lg-4 list-unstyled position-relative" data-list-card data-title="{{ post.title | escape }}" data-subtitle="{{ post.subtitle | escape }}" data-categories="{{ post.categories | join: '|' | downcase | escape }}">
+            <article class="card checklist-card h-100">
+                <div class="card-body d-flex align-items-start gap-3">
+                    <span class="flex-shrink-0 emoji" aria-hidden="true">{{ post.emoji }}</span>
+                    <div>
+                        <h4 class="h5 card-title mb-2">
+                            <a href="{{ post.permalink | relative_url }}" class="stretched-link link-dark text-decoration-none" title="{{ post.subtitle }}">{{ post.title }}</a>
+                        </h4>
+                        <p class="card-text text-secondary mb-0">{{ post.subtitle }}</p>
+                    </div>
+                </div>
+            </article>
         </li>
         {% endfor %}
     </ul>
