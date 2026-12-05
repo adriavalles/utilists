@@ -10,6 +10,7 @@
     <link rel="shortcut icon" href="{{ "/favicon.ico" | relative_url }}" />
     <link rel="apple-touch-icon" href="{{ "/apple-touch-icon.png" | relative_url }}">
     <link rel="manifest" href="{{ "/manifest.json" | relative_url }}">
+    {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
 
     {% if layout.is_list %}
     <title>{{page.title}} - {{page.subtitle}} | {{site.title}}</title>
