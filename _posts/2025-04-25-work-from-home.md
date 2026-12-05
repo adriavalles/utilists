@@ -1,6 +1,6 @@
 ---
 layout: list
-title: "Remote Office"
+title: "Home Office Setup"
 permalink: "/remote-work-office-setup/"
 categories: [Work, Home]
 

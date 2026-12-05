@@ -1,6 +1,6 @@
 ---
 layout: list
-title: "Summer Trip"
+title: "Summer Vacation"
 permalink: "/summer-vacation-packing-and-travel/"
 categories: [Travel, Summer]
 

@@ -1,6 +1,6 @@
 ---
 layout: list
-title: "Swimming Pool"
+title: "Pool Day"
 permalink: "/swimming-pool-essentials-and-gear/"
 categories: [Wellness, Summer]
 
