@@ -57,6 +57,10 @@ p.description {
     text-align: left;
 }
 
+p.description.home-description {
+    max-width: none;
+}
+
 p#contribute small {
     margin-right: 20px;
 }
