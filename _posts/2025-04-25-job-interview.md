@@ -74,4 +74,4 @@ items:
         - 'Positive affirmations'
         - 'Relaxation techniques'
         - 'Stress management'
-----
+---

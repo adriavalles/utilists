@@ -95,4 +95,4 @@ items:
         - 'Sleeping bags'
         - 'Stuffed animals (for children)'
         - 'Warm clothing'
-----
+---

@@ -74,4 +74,4 @@ items:
         - 'Dust cloth'
         - 'Room spray'
         - 'Vacuum cleaner'
-----
+---
