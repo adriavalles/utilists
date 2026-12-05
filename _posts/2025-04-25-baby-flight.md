@@ -35,7 +35,7 @@ items:
         - 'Bottles'
         - 'Breast pump'
         - 'Burp cloths'
-        - 'Optional: Formula (if needed)'
+        - 'Formula (if needed)'
         - 'Milk storage bags'
         - 'Snacks'
         - 'Sippy cups'
@@ -65,6 +65,6 @@ items:
         - 'Hat'
         - 'Socks'
         - 'Sweater or jacket'
-        - 'Optional: Swimwear (if needed)'
+        - 'Swimwear (if needed)'
         - 'Weather-appropriate clothing'
 ---

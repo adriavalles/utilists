@@ -26,7 +26,7 @@ items:
         - 'Noise-canceling headphones'
         - 'Power strip with surge protection'
         - 'USB-C or Thunderbolt dock'
-        - 'Optional: Webcam (if not built-in)'
+        - 'Webcam (if not built-in)'
         - 'Wireless keyboard and mouse'
     - name: Workspace Environment
       items:
@@ -37,7 +37,7 @@ items:
         - 'Diffuser or air freshener'
         - 'Healthy snacks and water bottle'
         - 'Inspirational wall art'
-        - 'Optional: Room divider (if needed)'
+        - 'Room divider (if needed)'
         - 'Soundproofing panels'
         - 'Storage solutions'
         - 'Whiteboard or bulletin board'
