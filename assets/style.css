@@ -61,14 +61,14 @@ p#contribute a:hover {
     }
     100% {
         text-decoration: line-through;
-        color: #CCC;
+        color: #6c757d;
     }
 }
 
 @keyframes unStrikeThrough {
     0% {
         text-decoration: line-through;
-        color: #CCC;
+        color: #6c757d;
     }
     100% {
         text-decoration: none;
