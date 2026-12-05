@@ -18,9 +18,10 @@ Prefix an item with `Optional: ` to show an Optional badge in the checklist. The
 ```yml
 items:
     - name: First group
+      items:
         - 'First item'
         - 'Second item'
-        - 'Missing item' <--- Add it here
+        - 'Missing item' # Add it here
 ```
 
 #### Creating a new list
