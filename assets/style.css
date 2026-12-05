@@ -3,6 +3,27 @@
     height: 5px;
 }
 
+.checklist-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    margin-inline: -0.75rem;
+    padding: 0.75rem;
+    background: rgba(var(--bs-body-bg-rgb), 0.96);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0.25rem 0.75rem rgba(33, 37, 41, 0.08);
+}
+
+.checklist-progress-summary {
+    min-width: 0;
+}
+
+.checklist-progress {
+    width: 9rem;
+    flex-shrink: 1;
+}
+
 footer#page-footer {
     text-align: center;
     font-size: 0.8em;
@@ -139,11 +160,28 @@ ul.utilist li label {
     }
 }
 
-@media print {
-    .progress {
-        display: none !important;
+@media screen and (max-width: 575.98px) {
+    .checklist-toolbar {
+        margin-inline: -0.5rem;
+        padding: 0.625rem 0.5rem;
     }
 
+    .checklist-progress {
+        width: 7rem;
+    }
+
+    .checklist-actions {
+        width: 100%;
+    }
+
+    .checklist-actions .btn {
+        flex: 1 1 auto;
+        padding-inline: 0.4rem;
+        white-space: nowrap;
+    }
+}
+
+@media print {
     .utilist .list-group-item {
         break-inside: avoid;
     }
