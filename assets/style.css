@@ -59,6 +59,7 @@ p.description {
 
 p.description.home-description {
     max-width: none;
+    margin-block: 2rem 2.25rem;
 }
 
 .home-filters {
