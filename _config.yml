@@ -18,6 +18,8 @@ tagline: "Smart checklists for every adventure"
 email: no-reply@no-email.com
 description: >- # this means to ignore newlines until "baseurl:"
   Practical checklists for travel, home, work, wellness, and special events. Find packing lists and step-by-step guides to help you prepare and stay organized.
+home_description: >-
+  From packing for a trip, preparing for a hike, or planning a move to organizing work, home routines, wellness, and special events, utilists offers practical checklists to help you remember the details. Browse focused guides for travel, home, work, wellness, and celebrations, then search or filter by category to find the list you need. Check items off as you go, hide completed tasks, and print a copy when you want to take your plan with you.
 logo: /assets/imgs/utilists_logo.png
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://utilists.adriavalles.net" # the base hostname & protocol for your site, e.g. http://example.com

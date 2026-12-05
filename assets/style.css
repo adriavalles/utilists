@@ -172,25 +172,13 @@ ul#utilists-preview {
 }
 
 ul#utilists-preview .emoji {
-    font-size: 2.2em;
-    line-height: 1.15;
+    font-size: 2.8em;
     transition: transform 0.3s ease;
 }
 
 ul#utilists-preview li:hover .emoji,
 ul#utilists-preview li:focus-within .emoji {
     transform: scale(1.2);
-}
-
-.checklist-card {
-    border: 0;
-    background-color: transparent;
-    transition: background-color 0.2s ease;
-}
-
-.checklist-card:hover,
-.checklist-card:focus-within {
-    background-color: var(--bs-light);
 }
 
 #emoji-jumbo {
