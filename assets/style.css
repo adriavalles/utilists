@@ -100,13 +100,14 @@ ul#utilists-preview li:focus-within .emoji {
 }
 
 .checklist-card {
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    border: 0;
+    background-color: transparent;
+    transition: background-color 0.2s ease;
 }
 
 .checklist-card:hover,
 .checklist-card:focus-within {
-    border-color: #adb5bd;
-    box-shadow: var(--bs-box-shadow-sm);
+    background-color: var(--bs-light);
 }
 
 #emoji-jumbo {
