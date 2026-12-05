@@ -6,7 +6,7 @@ categories: [Work]
 
 emoji: "💼"
 subtitle: "Complete checklist for job interview preparation and success."
-description: "Ace your next job interview with our comprehensive preparation checklist. From research and documents to appearance and follow-up, this guide ensures you're fully prepared to make a great impression and land your dream job."
+description: "Prepare for a job interview with a checklist for company research, documents, travel, outfit, questions, and follow-up."
 
 items:
     - name: Research & Preparation
@@ -74,4 +74,4 @@ items:
         - 'Positive affirmations'
         - 'Relaxation techniques'
         - 'Stress management'
---- 
+----

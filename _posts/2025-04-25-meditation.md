@@ -6,7 +6,7 @@ categories: [Wellness]
 
 emoji: "🧘"
 subtitle: "Essential items for creating a peaceful meditation space."
-description: "Create your perfect meditation sanctuary with our comprehensive setup checklist. From comfort items to ambiance enhancers, this guide helps you design a peaceful space that supports your meditation practice and promotes mindfulness."
+description: "Set up a peaceful meditation space with essentials for seating, lighting, sound, comfort, and a simple practice routine."
 
 items:
     - name: Essentials
@@ -74,4 +74,4 @@ items:
         - 'Dust cloth'
         - 'Room spray'
         - 'Vacuum cleaner'
---- 
+----

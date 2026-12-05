@@ -6,7 +6,7 @@ categories: [Home]
 
 emoji: "🏠"
 subtitle: "Complete checklist for a smooth and organized house move."
-description: "Moving to a new home? Our comprehensive moving checklist covers everything from packing supplies to essential documents and utilities setup. Perfect for first-time movers and experienced relocators alike, this guide ensures you won't forget any crucial steps in your moving process."
+description: "Organize your move with a checklist for packing supplies, utilities, address changes, documents, cleaning, and moving-day essentials."
 
 items:
     - name: Essentials
@@ -93,4 +93,4 @@ items:
         - 'Locksmith contact'
         - 'Neighborhood watch info'
         - 'Spare keys'
---- 
+----

@@ -6,7 +6,7 @@ categories: [Travel, Summer]
 
 emoji: "☀️"
 subtitle: "Complete packing list for your perfect summer getaway."
-description: "Never forget anything again with our comprehensive summer vacation packing list! Whether you're heading to tropical beaches, European cities, or mountain retreats, this ultimate checklist covers everything from essential clothing to tech gadgets, beach gear, and travel documents. Perfect for family vacations, romantic getaways, or solo adventures."
+description: "Plan a summer getaway with a packing list for warm-weather clothing, beach gear, travel documents, toiletries, and everyday essentials."
 
 items:
     - name: Essentials

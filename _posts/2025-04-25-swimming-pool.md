@@ -6,7 +6,7 @@ categories: [Wellness, Summer]
 
 emoji: "🏊"
 subtitle: "Essential items for a perfect day at the pool."
-description: 'The most complete checklist for your pool day: from essential swimming gear to hygiene items and entertainment. Perfect for families, swimmers, and pool enthusiasts. Make sure you have everything you need for a perfect day at the pool!'
+description: "Pack for a day at the pool with swimwear, towels, sun protection, hygiene supplies, snacks, and entertainment."
 
 items:
     - name: Essentials

@@ -6,7 +6,7 @@ categories: [Home]
 
 emoji: "🚨"
 subtitle: "Essential items for emergency preparedness at home."
-description: "Be prepared for any emergency with our comprehensive home emergency kit checklist. From natural disasters to power outages, this guide ensures you have all the necessary supplies to keep your family safe and comfortable during unexpected situations."
+description: "Build a home emergency kit with water, food, first-aid supplies, lighting, documents, and essentials for outages or severe weather."
 
 items:
     - name: Essentials
@@ -95,4 +95,4 @@ items:
         - 'Sleeping bags'
         - 'Stuffed animals (for children)'
         - 'Warm clothing'
---- 
+----
