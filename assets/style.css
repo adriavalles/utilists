@@ -137,3 +137,13 @@ ul.utilist li label {
         height: 75px;
     }
 }
+
+@media print {
+    .progress {
+        display: none !important;
+    }
+
+    .utilist .list-group-item {
+        break-inside: avoid;
+    }
+}

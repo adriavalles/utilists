@@ -7,6 +7,7 @@ const elements = {
     progressElement: document.querySelector('.progress'),
     clearButton: document.getElementById('clear-checked-items'),
     toggleButton: document.getElementById('toggle-checked-items-visibility'),
+    printButton: document.getElementById('print-checklist'),
     listItems: document.querySelectorAll('ul.utilist li'),
     checkboxes: document.querySelectorAll('ul.utilist .form-check-input'),
     progressCount: document.getElementById('progress-count')
@@ -133,6 +134,10 @@ function initializeEventListeners() {
 
     if (elements.toggleButton) {
         elements.toggleButton.addEventListener('click', toggleAllCheckedItemsVisibility);
+    }
+
+    if (elements.printButton) {
+        elements.printButton.addEventListener('click', () => window.print());
     }
 }
 
