@@ -70,11 +70,11 @@ function updateToggleButtonState() {
     if (showCheckedItems) {
         icon.classList.remove('bi-eye');
         icon.classList.add('bi-eye-slash');
-        elements.toggleButton.innerHTML = '<i class="bi bi-eye-slash"></i> Hide checked items';
+        elements.toggleButton.innerHTML = '<i class="bi bi-eye-slash" aria-hidden="true"></i> Hide checked';
     } else {
         icon.classList.remove('bi-eye-slash');
         icon.classList.add('bi-eye');
-        elements.toggleButton.innerHTML = '<i class="bi bi-eye"></i> Show checked items';
+        elements.toggleButton.innerHTML = '<i class="bi bi-eye" aria-hidden="true"></i> Show checked';
     }
 }
 
