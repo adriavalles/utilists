@@ -144,6 +144,17 @@ ul.utilist li label {
     cursor: pointer;
 }
 
+ul.utilist li.visible-first {
+    border-top-width: var(--bs-list-group-border-width);
+    border-top-left-radius: var(--bs-list-group-border-radius);
+    border-top-right-radius: var(--bs-list-group-border-radius);
+}
+
+ul.utilist li.visible-last {
+    border-bottom-left-radius: var(--bs-list-group-border-radius);
+    border-bottom-right-radius: var(--bs-list-group-border-radius);
+}
+
 ul.utilist li.done label {
     color: #CCC;
     animation: strikeThrough 0.3s ease-out forwards;

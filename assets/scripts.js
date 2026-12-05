@@ -86,6 +86,18 @@ function toggleItemVisibility(item, shouldShow) {
     }
 }
 
+function updateVisibleListEdges() {
+    document.querySelectorAll('ul.utilist').forEach(list => {
+        const items = Array.from(list.querySelectorAll(':scope > li'));
+        const visibleItems = items.filter(item => item.style.display !== 'none');
+
+        items.forEach(item => {
+            item.classList.toggle('visible-first', item === visibleItems[0]);
+            item.classList.toggle('visible-last', item === visibleItems[visibleItems.length - 1]);
+        });
+    });
+}
+
 function toggleAllCheckedItemsVisibility() {
     showCheckedItems = !showCheckedItems;
     updateToggleButtonState();
@@ -93,6 +105,8 @@ function toggleAllCheckedItemsVisibility() {
     document.querySelectorAll('ul.utilist li.done').forEach(item => {
         toggleItemVisibility(item, showCheckedItems);
     });
+
+    updateVisibleListEdges();
 }
 
 // Checkbox handlers
@@ -104,6 +118,7 @@ function handleCheckboxChange(checkbox) {
         listItem.style.display = 'none';
     }
     
+    updateVisibleListEdges();
     updateProgress();
 }
 
@@ -117,6 +132,7 @@ function resetListProgress() {
 
     showCheckedItems = true;
     updateToggleButtonState();
+    updateVisibleListEdges();
     updateProgress();
 }
 
@@ -142,4 +158,5 @@ function initializeEventListeners() {
 }
 
 initializeEventListeners();
+updateVisibleListEdges();
 updateProgress();
