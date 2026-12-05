@@ -39,7 +39,7 @@ items:
         - 'Earphones'
         - 'eReader/Kindle'
         - 'Hair dryer'
-        - 'Laptop (if needed)'
+        - 'Optional: Laptop (if needed)'
         - 'Portable charger'
         - 'Tablet'
         - 'Universal adapter'

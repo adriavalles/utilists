@@ -68,7 +68,7 @@ items:
     - name: Personal Care
       items:
         - 'Contact lens solution'
-        - 'Diapers (if needed)'
+        - 'Optional: Diapers (if needed)'
         - 'Feminine supplies'
         - 'Hand sanitizer'
         - 'Moist towelettes'
@@ -95,4 +95,4 @@ items:
         - 'Sleeping bags'
         - 'Stuffed animals (for children)'
         - 'Warm clothing'
---- 
+---

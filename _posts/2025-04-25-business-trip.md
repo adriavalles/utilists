@@ -67,7 +67,7 @@ items:
         - 'Eye mask'
         - 'Hand sanitizer'
         - 'Neck pillow'
-        - 'Sleeping pills (if needed)'
+        - 'Optional: Sleeping pills (if needed)'
         - 'Travel blanket'
         - 'Vitamins'
         - 'Water bottle'

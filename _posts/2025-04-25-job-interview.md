@@ -25,7 +25,7 @@ items:
         - 'Cover letter'
         - 'List of references'
         - 'Notebook and pen'
-        - 'Portfolio (if applicable)'
+        - 'Optional: Portfolio (if applicable)'
         - 'Questions for interviewer'
         - 'Work samples'
     - name: Professional Attire
@@ -41,7 +41,7 @@ items:
         - 'Charged phone'
         - 'Email access'
         - 'Headphones'
-        - 'Laptop (if needed)'
+        - 'Optional: Laptop (if needed)'
         - 'Portfolio website'
         - 'Presentation materials'
         - 'Video call setup (if virtual)'
@@ -58,7 +58,7 @@ items:
         - 'Breath mints'
         - 'Deodorant'
         - 'Hair products'
-        - 'Makeup (if applicable)'
+        - 'Optional: Makeup (if applicable)'
         - 'Perfume/cologne'
         - 'Tissues'
     - name: Follow-up
@@ -74,4 +74,4 @@ items:
         - 'Positive affirmations'
         - 'Relaxation techniques'
         - 'Stress management'
---- 
+---

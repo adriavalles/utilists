@@ -35,9 +35,11 @@ is_list: true
         <h4>{{ groups.name }}</h4>
         <ul class="utilist list-group">
             {% for item in groups.items %}
+            {% assign item_prefix = item | slice: 0, 10 %}
+            {% assign item_label = item | remove_first: 'Optional: ' %}
             <li class="list-group-item">
                 <input class="form-check-input me-2" type="checkbox" value="" id="{{ item | slugify }}">
-                <label class="form-check-label stretched-link" for="{{ item | slugify }}">{{ item }}</label>
+                <label class="form-check-label stretched-link" for="{{ item | slugify }}">{{ item_label }}{% if item_prefix == 'Optional: ' %} <span class="badge rounded-pill bg-light text-secondary border ms-1">Optional</span>{% endif %}</label>
             </li>
             {% endfor %}
         </ul>

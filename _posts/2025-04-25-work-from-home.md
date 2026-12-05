@@ -26,7 +26,7 @@ items:
         - 'Noise-canceling headphones'
         - 'Power strip with surge protection'
         - 'USB-C or Thunderbolt dock'
-        - 'Webcam (if not built-in)'
+        - 'Optional: Webcam (if not built-in)'
         - 'Wireless keyboard and mouse'
     - name: Communication & Collaboration
       items:
@@ -57,7 +57,7 @@ items:
         - 'Diffuser or air freshener'
         - 'Healthy snacks and water bottle'
         - 'Inspirational wall art'
-        - 'Room divider (if needed)'
+        - 'Optional: Room divider (if needed)'
         - 'Soundproofing panels'
         - 'Storage solutions'
         - 'Whiteboard or bulletin board'

@@ -13,6 +13,8 @@ If you don't know how to contribute to a GitHub repository, check the [this](htt
 1. Open the appropriate list file under `_posts` folder. In the "permalink" line you can find the URL that is being used.
 2. Add the missing item into the appropriate group.
 
+Prefix an item with `Optional: ` to show an Optional badge in the checklist. The prefix is hidden from the item label, so `Optional: Outdoor lighting (if needed)` appears as “Outdoor lighting (if needed)” with an Optional badge.
+
 ```yml
 items:
     - name: First group
