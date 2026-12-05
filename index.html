@@ -21,14 +21,19 @@ layout: default
 
 <section aria-labelledby="lists-heading">
     <h3 id="lists-heading" class="visually-hidden">Available checklists</h3>
-    <div class="row g-2 mb-3" role="search" aria-label="Find checklists">
-        <div class="col-md-8">
-            <label for="list-search" class="form-label">Search checklists</label>
-            <input id="list-search" class="form-control" type="search" placeholder="Try “travel” or “baby”">
+    <div class="home-filters d-flex align-items-center gap-2 mb-2" role="search" aria-label="Find checklists">
+        <div class="input-group input-group-sm home-search">
+            <span class="input-group-text bg-light border-end-0 text-secondary" aria-hidden="true"><i class="bi bi-search"></i></span>
+            <label for="list-search" class="visually-hidden">Search checklists</label>
+            <input id="list-search" class="form-control bg-light border-start-0 ps-0" type="search" placeholder="Search checklists">
         </div>
-        <div class="col-md-4">
-            <label for="category-filter" class="form-label">Category</label>
-            <select id="category-filter" class="form-select">
+        <div class="home-category-filter" id="home-category-filter">
+            <button type="button" class="btn btn-sm home-category-toggle d-sm-none" id="category-filter-toggle" aria-controls="category-filter" aria-expanded="false" aria-label="Filter by category">
+                <i class="bi bi-funnel" aria-hidden="true"></i>
+                <span id="category-filter-toggle-label">Filter</span>
+            </button>
+            <label for="category-filter" class="visually-hidden">Filter checklists by category</label>
+            <select id="category-filter" class="form-select form-select-sm bg-light border-0 home-category-select">
                 <option value="">All categories</option>
                 {% assign categories = site.categories | sort %}
                 {% for category in categories %}

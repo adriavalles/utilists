@@ -15,6 +15,9 @@ const elements = {
 const homeFilters = {
     search: document.getElementById('list-search'),
     category: document.getElementById('category-filter'),
+    categoryContainer: document.getElementById('home-category-filter'),
+    categoryToggle: document.getElementById('category-filter-toggle'),
+    categoryToggleLabel: document.getElementById('category-filter-toggle-label'),
     cards: document.querySelectorAll('[data-list-card]'),
     count: document.getElementById('list-results-count'),
     emptyState: document.getElementById('no-list-results')
@@ -45,7 +48,20 @@ function filterChecklistCards() {
 
 if (homeFilters.search && homeFilters.category) {
     homeFilters.search.addEventListener('input', filterChecklistCards);
-    homeFilters.category.addEventListener('change', filterChecklistCards);
+    homeFilters.category.addEventListener('change', () => {
+        filterChecklistCards();
+        if (homeFilters.categoryToggleLabel) {
+            homeFilters.categoryToggleLabel.textContent = homeFilters.category.value
+                ? homeFilters.category.selectedOptions[0].textContent
+                : 'Filter';
+        }
+        homeFilters.categoryContainer?.classList.remove('is-open');
+        homeFilters.categoryToggle?.setAttribute('aria-expanded', 'false');
+    });
+    homeFilters.categoryToggle?.addEventListener('click', () => {
+        const isOpen = homeFilters.categoryContainer.classList.toggle('is-open');
+        homeFilters.categoryToggle.setAttribute('aria-expanded', String(isOpen));
+    });
     filterChecklistCards();
 }
 
