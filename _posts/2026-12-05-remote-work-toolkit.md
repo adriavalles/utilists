@@ -6,7 +6,8 @@ categories: [Work]
 
 emoji: "🧰"
 subtitle: "Software and tools for collaborating and staying organized remotely."
-description: "A categorized guide to communication, file sharing, meetings, planning, and productivity tools for remote teams and independent workers."
+description: "Compare remote work tools for communication, collaboration, file sharing, meetings, planning, and productivity across teams and independent workflows. Use the categories to organize software for working together and managing tasks."
+seo_description_max_words: 18
 
 items:
     - name: Communication & Collaboration

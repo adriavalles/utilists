@@ -6,7 +6,8 @@ categories: [Work, Travel]
 
 emoji: "💼"
 subtitle: "Essential items for a successful business trip."
-description: "Prepare for a business trip with a packing list for work clothes, documents, electronics, and travel essentials."
+description: "Pack for a business trip with work clothes, travel documents, electronics, meeting materials, and personal essentials. Keep important items easy to reach and tailor the list to your itinerary and length of stay."
+seo_description_max_words: 16
 
 items:
     - name: Essentials

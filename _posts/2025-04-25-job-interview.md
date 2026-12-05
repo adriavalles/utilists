@@ -6,7 +6,8 @@ categories: [Work]
 
 emoji: "💼"
 subtitle: "Complete checklist for job interview preparation and success."
-description: "Prepare for a job interview with a checklist for company research, documents, travel, outfit, questions, and follow-up."
+description: "Prepare for a job interview with company research, documents, a professional outfit, technology, travel plans, questions, and follow-up tasks. Use the list to organize the practical details before interview day and focus on the conversation."
+seo_description_max_words: 19
 
 items:
     - name: Research & Preparation

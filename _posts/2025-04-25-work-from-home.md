@@ -6,7 +6,8 @@ categories: [Work, Home]
 
 emoji: "🖥️"
 subtitle: "Physical workspace essentials for a productive home office."
-description: "Set up a comfortable, functional home workspace with the furniture, equipment, and environment items that support your day-to-day work."
+description: "Set up a home office with a desk, ergonomic chair, computer equipment, lighting, and workspace essentials. Use the checklist to plan a comfortable, functional setup that fits your room, work needs, and available equipment."
+seo_description_max_words: 16
 
 items:
     - name: Workspace Essentials

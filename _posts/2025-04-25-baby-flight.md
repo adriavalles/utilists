@@ -6,7 +6,8 @@ categories: [Baby, Travel]
 
 emoji: "🧑‍🍼"
 subtitle: "Essential items for a stress-free flight with your baby."
-description: "Prepare for a flight with a baby using a checklist for carry-on essentials, feeding supplies, comfort, documents, and travel gear."
+description: "Prepare for a baby’s flight with a checklist for travel documents, feeding supplies, baby care, clothing, comfort items, and carry-on gear for the journey. Organize what you need before departure and keep in-flight necessities easy to reach."
+seo_description_max_words: 24
 
 items:
     - name: Essentials

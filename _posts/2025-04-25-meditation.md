@@ -6,7 +6,8 @@ categories: [Wellness]
 
 emoji: "🧘"
 subtitle: "Essential items for creating a peaceful meditation space."
-description: "Set up a peaceful meditation space with essentials for seating, lighting, sound, comfort, and a simple practice routine."
+description: "Create a meditation space with seating, lighting, sound, comfort items, decor, and supplies for keeping the area organized. Use the checklist to prepare a quiet, practical corner that suits your routine and home."
+seo_description_max_words: 18
 
 items:
     - name: Essentials

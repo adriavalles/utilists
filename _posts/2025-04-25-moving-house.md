@@ -6,7 +6,8 @@ categories: [Home]
 
 emoji: "🏠"
 subtitle: "Complete checklist for a smooth and organized house move."
-description: "Organize your move with a checklist for packing supplies, utilities, address changes, documents, cleaning, and moving-day essentials."
+description: "Organize a house move with packing supplies, essential documents, utility changes, moving-day items, new-home setup, cleaning, and safety tasks. Work through the list ahead of time to keep important details in order before and after moving day."
+seo_description_max_words: 19
 
 items:
     - name: Essentials

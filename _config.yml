@@ -22,6 +22,12 @@ logo: /assets/imgs/utilists_logo.png
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://utilists.adriavalles.net" # the base hostname & protocol for your site, e.g. http://example.com
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      seo_description_max_words: 24
+
 # Build settings
 markdown: kramdown
 plugins:

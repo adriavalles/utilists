@@ -6,7 +6,8 @@ categories: [Travel, Summer]
 
 emoji: "☀️"
 subtitle: "Complete packing list for your perfect summer getaway."
-description: "Plan a summer getaway with a packing list for warm-weather clothing, beach gear, travel documents, toiletries, and everyday essentials."
+description: "Plan a summer trip with warm-weather clothes, beach gear, toiletries, travel documents, money, electronics, health supplies, and everyday essentials. Use the checklist for your itinerary, then adjust it for the weather and length of your stay."
+seo_description_max_words: 19
 
 items:
     - name: Essentials

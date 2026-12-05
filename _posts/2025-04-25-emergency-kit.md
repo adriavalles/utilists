@@ -6,7 +6,8 @@ categories: [Home]
 
 emoji: "🚨"
 subtitle: "Essential items for emergency preparedness at home."
-description: "Build a home emergency kit with water, food, first-aid supplies, lighting, documents, and essentials for outages or severe weather."
+description: "Prepare a home emergency kit with water, food, first aid, lighting, batteries, important documents, communication, and personal care supplies. Review the list for your household and check stored items regularly so essentials are ready when needed."
+seo_description_max_words: 19
 
 items:
     - name: Essentials

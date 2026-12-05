@@ -6,7 +6,8 @@ categories: [Work]
 
 emoji: "🧭"
 subtitle: "Routines and boundaries for a sustainable remote workday."
-description: "Build a remote work routine with practical prompts for planning your day, communicating with your team, taking breaks, and setting boundaries."
+description: "Build a remote work routine with prompts for planning priorities, communicating with your team, taking breaks, and setting boundaries. Use the checklist to shape a workday that supports focus, regular pauses, and a clear end to work."
+seo_description_max_words: 19
 
 items:
     - name: Daily routines & boundaries

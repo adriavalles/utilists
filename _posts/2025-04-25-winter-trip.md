@@ -6,7 +6,8 @@ categories: [Travel]
 
 emoji: "❄️"
 subtitle: "Complete packing guide for your winter vacation."
-description: "Pack for a winter vacation with warm layers, footwear, travel documents, toiletries, electronics, and gear for cold-weather activities."
+description: "Pack for a winter trip with warm layers, suitable footwear, travel documents, toiletries, electronics, sleep comforts, and gear for snow sports. Adjust the checklist to the forecast and your plans, from a ski holiday to a winter city break."
+seo_description_max_words: 21
 
 items:
     - name: Essentials
