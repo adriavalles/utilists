@@ -14,7 +14,7 @@ is_list: true
         </div>
         <div class="flex-grow-1 ms-3">
             <h1 class="display-4">{{ page.title }}</h1>
-            <h2 class="h5 fw-light">{{ page.subtitle }}</h2>
+            <p class="h5 fw-light">{{ page.subtitle }}</p>
         </div>
     </div>
 </div>
@@ -38,7 +38,7 @@ is_list: true
 
     <div class="col-lg-8">
         {% for groups in page.items %}
-        <h4>{{ groups.name }}</h4>
+        <h2 class="h4">{{ groups.name }}</h2>
         <ul class="utilist list-group">
             {% for item in groups.items %}
             <li class="list-group-item">
@@ -55,8 +55,8 @@ is_list: true
 
     <div class="col-lg-4 d-print-none" id="sidebar">
         {% for category in page.categories %}
-        {% if site.categories[category].size <= 1%} {% continue %} {% endif %} <h5>Other {{ category | downcase }}
-            checklists</h5>
+        {% if site.categories[category].size <= 1%} {% continue %} {% endif %} <h2 class="h5">Other {{ category | downcase }}
+            checklists</h2>
             <ul>
                 {% for post in site.categories[category] %}
                 {% if post == page %} {% continue %} {% endif %}
